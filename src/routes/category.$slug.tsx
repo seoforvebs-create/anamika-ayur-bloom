@@ -39,7 +39,7 @@ function CategoryPage() {
           <p className="text-sm text-muted-foreground">{list.length} Ayurvedic products in this category</p>
         </div>
         <div className="mt-8 grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-4">
-          {list.map(p => <ProductCard key={p.slug} p={p} />)}
+          {list.map((p: typeof list[number]) => <ProductCard key={p.slug} p={p} />)}
         </div>
         {list.length === 0 && <p className="mt-10 text-center text-muted-foreground">No products yet. <Link to="/shop" className="text-primary underline">Browse all</Link></p>}
       </div>
