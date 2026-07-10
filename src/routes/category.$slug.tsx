@@ -28,7 +28,7 @@ export const Route = createFileRoute("/category/$slug")({
 });
 
 function CategoryPage() {
-  const { category, products } = Route.useLoaderData();
+  const { category, products: list } = Route.useLoaderData();
   return (
     <Layout>
       <div className="container-x py-8">
@@ -36,7 +36,12 @@ function CategoryPage() {
         <div className="mt-6 rounded-2xl bg-mint p-8">
           <div className="text-4xl">{category.icon}</div>
           <h1 className="mt-2 font-serif text-3xl text-primary">{category.name}</h1>
-          <p className="text-sm text-muted-foreground">{products.length} Ayurvedic products in this category</p>
+          <p className="text-sm text-muted-foreground">{list.length} Ayurvedic products in this category</p>
+        </div>
+        <div className="mt-8 grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-4">
+          {list.map(p => <ProductCard key={p.slug} p={p} />)}
+        </div>
+        {list.length === 0 && <p className="mt-10 text-center text-muted-foreground">No products yet. <Link to="/shop" className="text-primary underline">Browse all</Link></p>}
         </div>
         <div className="mt-8 grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-4">
           {products.map(p => <ProductCard key={p.slug} p={p} />)}
