@@ -3,7 +3,12 @@ import { Layout } from "@/components/Layout";
 import { ProductCard } from "@/components/ProductCard";
 import { Breadcrumbs } from "./shop";
 import { getProduct, products } from "@/data/products";
-import { Heart, ShoppingCart, Star, Truck, ShieldCheck, RefreshCw } from "lucide-react";
+import { Heart, MessageCircle, Star, Truck, ShieldCheck, RefreshCw } from "lucide-react";
+import { useState } from "react";
+import { useWishlist } from "@/store/useWishlist";
+import { useCart } from "@/store/useCart";
+import { useHydrated } from "@/hooks/useHydrated";
+import { productEnquiryMessage, whatsappUrl } from "@/lib/whatsapp";
 
 export const Route = createFileRoute("/products/$slug")({
   loader: ({ params }) => {
