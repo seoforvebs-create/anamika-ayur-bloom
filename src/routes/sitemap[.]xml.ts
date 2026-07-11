@@ -2,7 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import type {} from "@tanstack/react-start";
 import { products, categories, blogPosts } from "@/data/products";
 
-const BASE_URL = "";
+const BASE_URL = "https://anamika-roots.lovable.app";
 
 export const Route = createFileRoute("/sitemap.xml")({
   server: {

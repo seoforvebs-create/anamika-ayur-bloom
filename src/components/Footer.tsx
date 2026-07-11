@@ -1,6 +1,8 @@
 import { Link } from "@tanstack/react-router";
 import { MapPin, Phone, Mail } from "lucide-react";
 import { categories } from "@/data/products";
+import logo from "@/assets/anamika-logo.jpg.asset.json";
+import { PHONE_DISPLAY, PHONE_TEL } from "@/lib/whatsapp";
 
 export function Footer() {
   return (
@@ -8,7 +10,7 @@ export function Footer() {
       <div className="container-x grid gap-8 py-14 md:grid-cols-4">
         <div>
           <div className="flex items-center gap-2">
-            <span className="grid h-10 w-10 place-items-center rounded-full bg-secondary text-primary font-serif text-lg font-bold">A</span>
+            <img src={logo.url} alt="Anamika Ayurvedics" className="h-11 w-11 rounded-full bg-white object-cover" />
             <span className="font-serif text-xl font-bold">Anamika Ayurvedics</span>
           </div>
           <p className="mt-3 text-sm opacity-80">Kanpur-based Ayurvedic manufacturer crafting trusted herbal remedies for natural, everyday wellness.</p>
@@ -35,7 +37,7 @@ export function Footer() {
           <h4 className="mb-3 font-semibold">Contact Info</h4>
           <ul className="space-y-2 text-sm opacity-90">
             <li className="flex gap-2"><MapPin className="h-4 w-4 mt-0.5 shrink-0" /> B No 117/Q/455 C, Sharda Nagar, Kanpur, Uttar Pradesh, 208025, India</li>
-            <li className="flex gap-2"><Phone className="h-4 w-4 mt-0.5" /> <a href="tel:+918045479148" className="hover:text-secondary">+91 8045479148</a></li>
+            <li className="flex gap-2"><Phone className="h-4 w-4 mt-0.5" /> <a href={`tel:${PHONE_TEL}`} className="hover:text-secondary">{PHONE_DISPLAY}</a></li>
             <li className="flex gap-2"><Mail className="h-4 w-4 mt-0.5" /> care@anamikaayurvedics.com</li>
           </ul>
           <div className="mt-4 flex gap-2 text-xs opacity-80">VISA · MC · UPI · Paytm</div>

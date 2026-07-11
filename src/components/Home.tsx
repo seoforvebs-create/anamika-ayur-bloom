@@ -30,7 +30,7 @@ export function Home() {
             </div>
             <div className="relative flex items-end justify-center gap-3">
               {products.slice(6, 9).map((p, i) => (
-                <img key={p.slug} src={p.image} alt={p.name} className={`h-40 md:h-56 object-contain drop-shadow-2xl ${i===1?"md:h-64":""}`} loading="eager" />
+                <img key={p.slug} src={p.image} alt={p.name} style={{ mixBlendMode: "multiply" }} className={`h-40 md:h-56 object-contain drop-shadow-2xl ${i===1?"md:h-64":""}`} loading="eager" />
               ))}
             </div>
           </div>

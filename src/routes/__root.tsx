@@ -86,8 +86,6 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { name: "twitter:title", content: "Anamika Ayurvedics — Trusted Ayurvedic Medicine & Herbal Wellness | Kanpur" },
       { property: "og:description", content: "Shop authentic Ayurvedic churnas, oils, tonics and rejuvenators from Anamika Ayurvedics, Kanpur. Traditional herbal remedies crafted for everyday wellness." },
       { name: "twitter:description", content: "Shop authentic Ayurvedic churnas, oils, tonics and rejuvenators from Anamika Ayurvedics, Kanpur. Traditional herbal remedies crafted for everyday wellness." },
-      { property: "og:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/131558dc-6b7a-4801-8527-546c3d125e38/id-preview-16b071d7--0e6e8c98-7552-4b88-9f2e-82ffe49ca6bf.lovable.app-1783685236104.png" },
-      { name: "twitter:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/131558dc-6b7a-4801-8527-546c3d125e38/id-preview-16b071d7--0e6e8c98-7552-4b88-9f2e-82ffe49ca6bf.lovable.app-1783685236104.png" },
     ],
     links: [
       { rel: "preconnect", href: "https://fonts.googleapis.com" },

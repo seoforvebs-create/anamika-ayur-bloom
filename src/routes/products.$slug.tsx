@@ -3,7 +3,12 @@ import { Layout } from "@/components/Layout";
 import { ProductCard } from "@/components/ProductCard";
 import { Breadcrumbs } from "./shop";
 import { getProduct, products } from "@/data/products";
-import { Heart, ShoppingCart, Star, Truck, ShieldCheck, RefreshCw } from "lucide-react";
+import { Heart, MessageCircle, Star, Truck, ShieldCheck, RefreshCw } from "lucide-react";
+import { useState } from "react";
+import { useWishlist } from "@/store/useWishlist";
+import { useCart } from "@/store/useCart";
+import { useHydrated } from "@/hooks/useHydrated";
+import { productEnquiryMessage, whatsappUrl } from "@/lib/whatsapp";
 
 export const Route = createFileRoute("/products/$slug")({
   loader: ({ params }) => {
@@ -50,6 +55,17 @@ function ProductPage() {
   const p = Route.useLoaderData();
   const off = Math.round(((p.mrp - p.price) / p.mrp) * 100);
   const related = products.filter(x => x.categorySlug === p.categorySlug && x.slug !== p.slug).slice(0, 4);
+  const [qty, setQty] = useState(1);
+  const toggle = useWishlist((s) => s.toggle);
+  const wished = useWishlist((s) => s.items.includes(p.slug));
+  const addCart = useCart((s) => s.add);
+  const hydrated = useHydrated();
+
+  const onOrder = () => {
+    addCart(p.slug, qty);
+    window.open(whatsappUrl(productEnquiryMessage(p, qty)), "_blank", "noopener");
+  };
+
   return (
     <Layout>
       <div className="container-x py-8">
@@ -70,9 +86,16 @@ function ProductPage() {
               <span className="rounded bg-destructive px-2 py-0.5 text-xs font-bold text-destructive-foreground">{off}% OFF</span>
             </div>
             <p className="mt-4 text-sm text-foreground/80">{p.description}</p>
-            <div className="mt-6 flex gap-3">
-              <button className="btn-primary flex-1"><ShoppingCart className="h-4 w-4" /> Add to Cart</button>
-              <button className="btn-secondary"><Heart className="h-4 w-4" /> Wishlist</button>
+            <div className="mt-6 flex items-center gap-3">
+              <div className="flex items-center rounded-lg border border-border">
+                <button aria-label="Decrease" onClick={() => setQty(q => Math.max(1, q - 1))} className="px-3 py-2">−</button>
+                <span className="w-8 text-center text-sm font-semibold">{qty}</span>
+                <button aria-label="Increase" onClick={() => setQty(q => q + 1)} className="px-3 py-2">+</button>
+              </div>
+              <button onClick={onOrder} className="btn-primary flex-1"><MessageCircle className="h-4 w-4" /> Order on WhatsApp</button>
+              <button onClick={() => toggle(p.slug)} aria-label="Wishlist" className="btn-secondary">
+                <Heart className={`h-4 w-4 ${hydrated && wished ? "fill-current text-destructive" : ""}`} />
+              </button>
             </div>
             <div className="mt-6 grid grid-cols-3 gap-2 text-xs">
               <div className="flex items-center gap-2 rounded-lg bg-mint p-2"><Truck className="h-4 w-4 text-primary" /> Free shipping</div>

@@ -2,3 +2,7 @@ User-agent: *
 Allow: /
 Disallow: /cart
 Disallow: /checkout
+Disallow: /wishlist
+Disallow: /auth
+
+Sitemap: https://anamika-roots.lovable.app/sitemap.xml
