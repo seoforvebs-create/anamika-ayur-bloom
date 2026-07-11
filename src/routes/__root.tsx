@@ -87,7 +87,6 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { property: "og:description", content: "Shop authentic Ayurvedic churnas, oils, tonics and rejuvenators from Anamika Ayurvedics, Kanpur. Traditional herbal remedies crafted for everyday wellness." },
       { name: "twitter:description", content: "Shop authentic Ayurvedic churnas, oils, tonics and rejuvenators from Anamika Ayurvedics, Kanpur. Traditional herbal remedies crafted for everyday wellness." },
     ],
-    ],
     links: [
       { rel: "preconnect", href: "https://fonts.googleapis.com" },
       { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
