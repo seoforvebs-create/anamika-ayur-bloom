@@ -22,7 +22,7 @@ export const Route = createFileRoute("/")({
         "@type": "LocalBusiness",
         name: "Anamika Ayurvedics",
         url: CANONICAL,
-        telephone: "+91 8047796872",
+        telephone: "+91 7408146524",
         address: {
           "@type": "PostalAddress",
           streetAddress: "B No 117/Q/455 C, Sharda Nagar",

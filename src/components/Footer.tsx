@@ -9,10 +9,7 @@ export function Footer() {
     <footer className="mt-20 bg-primary text-primary-foreground">
       <div className="container-x grid gap-8 py-14 md:grid-cols-4">
         <div>
-          <div className="flex items-center gap-2">
-            <img src={logo.url} alt="Anamika Ayurvedics" className="h-11 w-11 rounded-full bg-white object-cover" />
-            <span className="font-serif text-xl font-bold">Anamika Ayurvedics</span>
-          </div>
+          <img src={logo.url} alt="Anamika Ayurvedics" className="h-16 w-auto rounded-lg bg-white object-contain p-1" />
           <p className="mt-3 text-sm opacity-80">Kanpur-based Ayurvedic manufacturer crafting trusted herbal remedies for natural, everyday wellness.</p>
         </div>
         <div>

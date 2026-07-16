@@ -1,6 +1,6 @@
-export const WHATSAPP_NUMBER = "918047796872";
-export const PHONE_DISPLAY = "+91 8047796872";
-export const PHONE_TEL = "+918047796872";
+export const WHATSAPP_NUMBER = "917408146524";
+export const PHONE_DISPLAY = "+91 7408146524";
+export const PHONE_TEL = "+917408146524";
 
 export function whatsappUrl(message: string) {
   return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
