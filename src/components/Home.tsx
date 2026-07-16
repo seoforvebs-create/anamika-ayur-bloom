@@ -17,21 +17,39 @@ export function Home() {
     <Layout>
       {/* 1. Hero */}
       <section className="container-x pt-6">
-        <div className="relative overflow-hidden rounded-3xl bg-primary text-primary-foreground">
-          <div className="grid gap-6 p-8 md:grid-cols-2 md:p-14">
+        <div className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-primary via-primary to-[#0f3a20] text-primary-foreground">
+          <div className="absolute -right-16 -top-16 h-72 w-72 rounded-full bg-secondary/20 blur-3xl" />
+          <div className="absolute -bottom-24 -left-24 h-80 w-80 rounded-full bg-light-teal/30 blur-3xl" />
+          <div className="relative grid gap-8 p-8 md:grid-cols-[1.1fr_1fr] md:p-14">
             <div className="flex flex-col justify-center">
-              <span className="mb-3 inline-block w-max rounded-full bg-secondary/90 px-3 py-1 text-xs font-bold text-secondary-foreground">Bestseller</span>
-              <h1 className="font-serif text-3xl leading-tight md:text-5xl">Boost Your Health with Trusted Ayurvedic Remedies</h1>
-              <p className="mt-4 max-w-md text-sm opacity-85">Hand-crafted churnas, oils and tonics from Anamika Ayurvedics — Kanpur's trusted herbal wellness brand since generations.</p>
-              <Link to="/shop" className="btn-secondary mt-6 w-max">Shop Now <ArrowRight className="h-4 w-4" /></Link>
-              <div className="mt-6 flex gap-1.5">
-                {[0,1,2].map(i => <span key={i} className={`h-1.5 rounded-full transition-all ${i===0?"w-6 bg-secondary":"w-1.5 bg-white/40"}`} />)}
+              <span className="mb-4 inline-flex w-max items-center gap-2 rounded-full bg-white/10 px-3 py-1 text-xs font-semibold uppercase tracking-widest">
+                <span className="h-1.5 w-1.5 rounded-full bg-secondary" /> Pure · Herbal · Trusted
+              </span>
+              <h1 className="font-serif text-3xl leading-[1.1] md:text-5xl lg:text-6xl">
+                Ancient Ayurveda,<br />
+                <span className="text-secondary">Modern Wellness.</span>
+              </h1>
+              <p className="mt-5 max-w-md text-sm opacity-85 md:text-base">
+                Discover authentic churnas, herbal oils and traditional tonics — hand-crafted in Kanpur with time-honoured Ayurvedic wisdom.
+              </p>
+              <div className="mt-7 flex flex-wrap gap-3">
+                <Link to="/shop" className="btn-secondary">Shop Collection <ArrowRight className="h-4 w-4" /></Link>
+                <Link to="/about-us" className="inline-flex items-center gap-2 rounded-full border border-white/30 px-5 py-2.5 text-sm font-semibold hover:bg-white/10">Our Story</Link>
+              </div>
+              <div className="mt-8 flex items-center gap-6 text-xs opacity-80">
+                <div><div className="text-xl font-bold text-secondary">21+</div>Products</div>
+                <div className="h-8 w-px bg-white/20" />
+                <div><div className="text-xl font-bold text-secondary">100%</div>Natural</div>
+                <div className="h-8 w-px bg-white/20" />
+                <div><div className="text-xl font-bold text-secondary">10k+</div>Happy Customers</div>
               </div>
             </div>
-            <div className="relative flex items-end justify-center gap-3">
-              {products.slice(6, 9).map((p, i) => (
-                <img key={p.slug} src={p.image} alt={p.name} style={{ mixBlendMode: "multiply" }} className={`h-40 md:h-56 object-contain drop-shadow-2xl ${i===1?"md:h-64":""}`} loading="eager" />
-              ))}
+            <div className="relative hidden md:flex items-center justify-center">
+              <div className="absolute h-72 w-72 rounded-full bg-white/10 backdrop-blur-sm" />
+              <div className="absolute h-56 w-56 rounded-full border border-white/20" />
+              <img src={products[6].image} alt={products[6].name} style={{ mixBlendMode: "multiply" }} className="relative h-72 object-contain drop-shadow-2xl" loading="eager" />
+              <img src={products[3].image} alt="" style={{ mixBlendMode: "multiply" }} className="absolute -left-4 bottom-6 h-32 object-contain drop-shadow-xl" loading="eager" />
+              <img src={products[13].image} alt="" style={{ mixBlendMode: "multiply" }} className="absolute -right-2 top-8 h-32 object-contain drop-shadow-xl" loading="eager" />
             </div>
           </div>
         </div>
