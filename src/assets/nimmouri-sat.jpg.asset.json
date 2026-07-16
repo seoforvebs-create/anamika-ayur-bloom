@@ -1,11 +1,11 @@
 {
-  "version": 1,
   "asset_id": "16bf6a26-0a1f-4a86-aa36-d49a6d8cce98",
-  "project_id": "0e6e8c98-7552-4b88-9f2e-82ffe49ca6bf",
-  "url": "/__l5e/assets-v1/16bf6a26-0a1f-4a86-aa36-d49a6d8cce98/nimmouri-sat.jpg",
-  "r2_key": "a/v1/0e6e8c98-7552-4b88-9f2e-82ffe49ca6bf/16bf6a26-0a1f-4a86-aa36-d49a6d8cce98/nimmouri-sat.jpg",
-  "original_filename": "nimmouri-sat.jpg",
-  "size": 22647,
   "content_type": "image/jpeg",
-  "created_at": "2026-07-11T07:13:55Z"
+  "created_at": "2026-07-11T07:13:55Z",
+  "original_filename": "nimmouri-sat.jpg",
+  "project_id": "786a77f6-3f7f-48db-9328-76db1706b3c2",
+  "r2_key": "a/v1/786a77f6-3f7f-48db-9328-76db1706b3c2/16bf6a26-0a1f-4a86-aa36-d49a6d8cce98/nimmouri-sat.jpg",
+  "size": 22647,
+  "url": "/__l5e/assets-v1/16bf6a26-0a1f-4a86-aa36-d49a6d8cce98/nimmouri-sat.jpg",
+  "version": 1
 }

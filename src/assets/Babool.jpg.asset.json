@@ -1,11 +1,11 @@
 {
-  "version": 1,
   "asset_id": "d46ddecc-ebc4-4fdb-b166-04b941f15e60",
-  "project_id": "0e6e8c98-7552-4b88-9f2e-82ffe49ca6bf",
-  "url": "/__l5e/assets-v1/d46ddecc-ebc4-4fdb-b166-04b941f15e60/Babool.jpg",
-  "r2_key": "a/v1/0e6e8c98-7552-4b88-9f2e-82ffe49ca6bf/d46ddecc-ebc4-4fdb-b166-04b941f15e60/Babool.jpg",
-  "original_filename": "Babool.jpg",
-  "size": 18371,
   "content_type": "image/jpeg",
-  "created_at": "2026-07-10T12:01:09Z"
+  "created_at": "2026-07-10T12:01:09Z",
+  "original_filename": "Babool.jpg",
+  "project_id": "786a77f6-3f7f-48db-9328-76db1706b3c2",
+  "r2_key": "a/v1/786a77f6-3f7f-48db-9328-76db1706b3c2/d46ddecc-ebc4-4fdb-b166-04b941f15e60/Babool.jpg",
+  "size": 18371,
+  "url": "/__l5e/assets-v1/d46ddecc-ebc4-4fdb-b166-04b941f15e60/Babool.jpg",
+  "version": 1
 }

@@ -1,11 +1,11 @@
 {
-  "version": 1,
   "asset_id": "c09c2d11-ea22-4342-a5bb-09d403deaa9c",
-  "project_id": "0e6e8c98-7552-4b88-9f2e-82ffe49ca6bf",
-  "url": "/__l5e/assets-v1/c09c2d11-ea22-4342-a5bb-09d403deaa9c/satritha-sat.png",
-  "r2_key": "a/v1/0e6e8c98-7552-4b88-9f2e-82ffe49ca6bf/c09c2d11-ea22-4342-a5bb-09d403deaa9c/satritha-sat.png",
-  "original_filename": "satritha-sat.png",
-  "size": 62876,
   "content_type": "image/png",
-  "created_at": "2026-07-11T07:13:55Z"
+  "created_at": "2026-07-11T07:13:55Z",
+  "original_filename": "satritha-sat.png",
+  "project_id": "786a77f6-3f7f-48db-9328-76db1706b3c2",
+  "r2_key": "a/v1/786a77f6-3f7f-48db-9328-76db1706b3c2/c09c2d11-ea22-4342-a5bb-09d403deaa9c/satritha-sat.png",
+  "size": 62876,
+  "url": "/__l5e/assets-v1/c09c2d11-ea22-4342-a5bb-09d403deaa9c/satritha-sat.png",
+  "version": 1
 }

@@ -1,11 +1,11 @@
 {
-  "version": 1,
   "asset_id": "432fba02-d93e-42f4-9aaa-4d95f864d987",
-  "project_id": "0e6e8c98-7552-4b88-9f2e-82ffe49ca6bf",
-  "url": "/__l5e/assets-v1/432fba02-d93e-42f4-9aaa-4d95f864d987/maha-bhringraj.png",
-  "r2_key": "a/v1/0e6e8c98-7552-4b88-9f2e-82ffe49ca6bf/432fba02-d93e-42f4-9aaa-4d95f864d987/maha-bhringraj.png",
-  "original_filename": "maha-bhringraj.png",
-  "size": 61189,
   "content_type": "image/png",
-  "created_at": "2026-07-11T07:13:55Z"
+  "created_at": "2026-07-11T07:13:55Z",
+  "original_filename": "maha-bhringraj.png",
+  "project_id": "786a77f6-3f7f-48db-9328-76db1706b3c2",
+  "r2_key": "a/v1/786a77f6-3f7f-48db-9328-76db1706b3c2/432fba02-d93e-42f4-9aaa-4d95f864d987/maha-bhringraj.png",
+  "size": 61189,
+  "url": "/__l5e/assets-v1/432fba02-d93e-42f4-9aaa-4d95f864d987/maha-bhringraj.png",
+  "version": 1
 }

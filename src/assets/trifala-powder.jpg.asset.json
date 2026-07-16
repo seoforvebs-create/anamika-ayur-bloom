@@ -1,11 +1,11 @@
 {
-  "version": 1,
   "asset_id": "620ae246-775b-4581-8f10-8d6258aab3d5",
-  "project_id": "0e6e8c98-7552-4b88-9f2e-82ffe49ca6bf",
-  "url": "/__l5e/assets-v1/620ae246-775b-4581-8f10-8d6258aab3d5/trifala-powder.jpg",
-  "r2_key": "a/v1/0e6e8c98-7552-4b88-9f2e-82ffe49ca6bf/620ae246-775b-4581-8f10-8d6258aab3d5/trifala-powder.jpg",
-  "original_filename": "trifala-powder.jpg",
-  "size": 16495,
   "content_type": "image/jpeg",
-  "created_at": "2026-07-11T07:13:55Z"
+  "created_at": "2026-07-11T07:13:55Z",
+  "original_filename": "trifala-powder.jpg",
+  "project_id": "786a77f6-3f7f-48db-9328-76db1706b3c2",
+  "r2_key": "a/v1/786a77f6-3f7f-48db-9328-76db1706b3c2/620ae246-775b-4581-8f10-8d6258aab3d5/trifala-powder.jpg",
+  "size": 16495,
+  "url": "/__l5e/assets-v1/620ae246-775b-4581-8f10-8d6258aab3d5/trifala-powder.jpg",
+  "version": 1
 }

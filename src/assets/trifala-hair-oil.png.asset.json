@@ -1,11 +1,11 @@
 {
-  "version": 1,
   "asset_id": "b577dce1-9596-4492-b9c8-e6110a9bcac7",
-  "project_id": "0e6e8c98-7552-4b88-9f2e-82ffe49ca6bf",
-  "url": "/__l5e/assets-v1/b577dce1-9596-4492-b9c8-e6110a9bcac7/trifala-hair-oil.png",
-  "r2_key": "a/v1/0e6e8c98-7552-4b88-9f2e-82ffe49ca6bf/b577dce1-9596-4492-b9c8-e6110a9bcac7/trifala-hair-oil.png",
-  "original_filename": "trifala-hair-oil.png",
-  "size": 57135,
   "content_type": "image/png",
-  "created_at": "2026-07-11T07:13:55Z"
+  "created_at": "2026-07-11T07:13:55Z",
+  "original_filename": "trifala-hair-oil.png",
+  "project_id": "786a77f6-3f7f-48db-9328-76db1706b3c2",
+  "r2_key": "a/v1/786a77f6-3f7f-48db-9328-76db1706b3c2/b577dce1-9596-4492-b9c8-e6110a9bcac7/trifala-hair-oil.png",
+  "size": 57135,
+  "url": "/__l5e/assets-v1/b577dce1-9596-4492-b9c8-e6110a9bcac7/trifala-hair-oil.png",
+  "version": 1
 }

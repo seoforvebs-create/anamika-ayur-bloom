@@ -1,11 +1,11 @@
 {
-  "version": 1,
   "asset_id": "fc6ee26b-8a10-4589-8f13-03f0259a7bc9",
-  "project_id": "0e6e8c98-7552-4b88-9f2e-82ffe49ca6bf",
-  "url": "/__l5e/assets-v1/fc6ee26b-8a10-4589-8f13-03f0259a7bc9/anamika-logo.jpg",
-  "r2_key": "a/v1/0e6e8c98-7552-4b88-9f2e-82ffe49ca6bf/fc6ee26b-8a10-4589-8f13-03f0259a7bc9/anamika-logo.jpg",
-  "original_filename": "anamika-logo.jpg",
-  "size": 7108,
   "content_type": "image/jpeg",
-  "created_at": "2026-07-11T07:13:55Z"
+  "created_at": "2026-07-11T07:13:55Z",
+  "original_filename": "anamika-logo.jpg",
+  "project_id": "786a77f6-3f7f-48db-9328-76db1706b3c2",
+  "r2_key": "a/v1/786a77f6-3f7f-48db-9328-76db1706b3c2/fc6ee26b-8a10-4589-8f13-03f0259a7bc9/anamika-logo.jpg",
+  "size": 7108,
+  "url": "/__l5e/assets-v1/fc6ee26b-8a10-4589-8f13-03f0259a7bc9/anamika-logo.jpg",
+  "version": 1
 }

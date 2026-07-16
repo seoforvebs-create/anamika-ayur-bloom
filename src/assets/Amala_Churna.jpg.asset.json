@@ -1,11 +1,11 @@
 {
-  "version": 1,
   "asset_id": "939b27ab-f1aa-4f71-89ab-a536cab2b062",
-  "project_id": "0e6e8c98-7552-4b88-9f2e-82ffe49ca6bf",
-  "url": "/__l5e/assets-v1/939b27ab-f1aa-4f71-89ab-a536cab2b062/Amala_Churna.jpg",
-  "r2_key": "a/v1/0e6e8c98-7552-4b88-9f2e-82ffe49ca6bf/939b27ab-f1aa-4f71-89ab-a536cab2b062/Amala_Churna.jpg",
-  "original_filename": "Amala_Churna.jpg",
-  "size": 14363,
   "content_type": "image/jpeg",
-  "created_at": "2026-07-10T12:01:09Z"
+  "created_at": "2026-07-10T12:01:09Z",
+  "original_filename": "Amala_Churna.jpg",
+  "project_id": "786a77f6-3f7f-48db-9328-76db1706b3c2",
+  "r2_key": "a/v1/786a77f6-3f7f-48db-9328-76db1706b3c2/939b27ab-f1aa-4f71-89ab-a536cab2b062/Amala_Churna.jpg",
+  "size": 14363,
+  "url": "/__l5e/assets-v1/939b27ab-f1aa-4f71-89ab-a536cab2b062/Amala_Churna.jpg",
+  "version": 1
 }
