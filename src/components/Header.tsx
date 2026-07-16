@@ -159,9 +159,7 @@ export function Header() {
       <nav className="hidden md:block border-b border-border bg-card">
         <div className="container-x flex flex-wrap items-center gap-x-6 gap-y-2 py-3 text-sm">
           {NAV.map((n) => (
-            n.params
-              ? <Link key={n.label} to={n.to} params={n.params} className="hover:text-primary">{n.label}</Link>
-              : <Link key={n.label} to={n.to} className="hover:text-primary">{n.label}</Link>
+            <Link key={n.label} to={n.to as any} params={n.params as any} className="hover:text-primary">{n.label}</Link>
           ))}
         </div>
       </nav>
@@ -171,9 +169,7 @@ export function Header() {
         <div className="md:hidden border-t border-border bg-card">
           <div className="container-x flex flex-col py-2">
             {NAV.map((n) => (
-              n.params
-                ? <Link key={n.label} to={n.to} params={n.params} onClick={() => setMenuOpen(false)} className="py-2 text-sm hover:text-primary">{n.label}</Link>
-                : <Link key={n.label} to={n.to} onClick={() => setMenuOpen(false)} className="py-2 text-sm hover:text-primary">{n.label}</Link>
+              <Link key={n.label} to={n.to as any} params={n.params as any} onClick={() => setMenuOpen(false)} className="py-2 text-sm hover:text-primary">{n.label}</Link>
             ))}
             <div className="mt-2 border-t border-border pt-2 flex flex-col">
               <Link to="/auth" onClick={() => setMenuOpen(false)} className="py-2 text-sm text-primary font-semibold">Login / Sign Up</Link>
