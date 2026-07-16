@@ -8,7 +8,8 @@ import { useWishlist } from "@/store/useWishlist";
 import { useCart } from "@/store/useCart";
 import { useHydrated } from "@/hooks/useHydrated";
 
-const NAV = [
+type NavItem = { label: string; to: string; params?: { slug: string } };
+const NAV: NavItem[] = [
   { to: "/", label: "Home" },
   { to: "/shop", label: "Shop" },
   { to: "/category/$slug", params: { slug: "churna-powder" }, label: "Churna & Powder" },
@@ -17,7 +18,7 @@ const NAV = [
   { to: "/category/$slug", params: { slug: "skin-care" }, label: "Skin Care" },
   { to: "/category/$slug", params: { slug: "digestive-care" }, label: "Digestive Care" },
   { to: "/category/$slug", params: { slug: "chyawanprash" }, label: "Chyawanprash" },
-] as const;
+];
 
 export function Header() {
   const [announce, setAnnounce] = useState(true);
