@@ -8,8 +8,8 @@ export const Route = createFileRoute("/")({
     meta: [
       { title: "Anamika Ayurvedics — Trusted Ayurvedic Medicine & Herbal Wellness | Kanpur" },
       { name: "description", content: "Shop authentic Ayurvedic churnas, oils, tonics and rejuvenators from Anamika Ayurvedics, Kanpur. Traditional herbal remedies crafted for everyday wellness." },
-      { property: "og:title", content: "Anamika Ayurvedics — Ayurvedic Medicine & Herbal Wellness" },
-      { property: "og:description", content: "Authentic Ayurvedic churnas, oils, tonics and rejuvenators from Kanpur, India." },
+      { property: "og:title", content: "Anamika Ayurvedics — Trusted Ayurvedic Medicine & Herbal Wellness | Kanpur" },
+      { property: "og:description", content: "Shop authentic Ayurvedic churnas, oils, tonics and rejuvenators from Anamika Ayurvedics, Kanpur. Traditional herbal remedies crafted for everyday wellness." },
       { property: "og:type", content: "website" },
       { property: "og:url", content: CANONICAL },
       { name: "twitter:card", content: "summary_large_image" },
