@@ -1,0 +1,10 @@
+[[redirects]]
+  from = "/__l5e/*"
+  to = "https://anamika-ayur-bloom.lovable.app/__l5e/:splat"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
