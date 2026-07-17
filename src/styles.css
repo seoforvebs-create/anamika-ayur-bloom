@@ -47,7 +47,7 @@
   --card-foreground: oklch(0.22 0.01 0);
   --popover: #FFFFFF;
   --popover-foreground: oklch(0.22 0.01 0);
-  --primary: oklch(0.38 0.09 150);
+  --primary: #8BAC07;
   --primary-foreground: #FFFFFF;
   --secondary: oklch(0.76 0.16 65);
   --secondary-foreground: oklch(0.22 0.01 0);
@@ -59,7 +59,7 @@
   --destructive-foreground: #FFFFFF;
   --border: #E6EAEE;
   --input: #E6EAEE;
-  --ring: oklch(0.38 0.09 150);
+  --ring: #8BAC07;
   --mint: #F5F7F9;
   --pale-yellow: #F5F7F9;
   --blush: #B8E9EB;

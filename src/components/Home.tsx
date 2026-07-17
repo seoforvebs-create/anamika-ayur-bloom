@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import { Layout } from "@/components/Layout";
 import { ProductCard } from "@/components/ProductCard";
 import { products, categories, blogPosts } from "@/data/products";
+import heroAmla from "@/assets/hero-amla.png.asset.json";
 
 const features = [
   { icon: Truck, title: "Free Shipping", sub: "On orders above ₹999" },
@@ -17,40 +18,39 @@ export function Home() {
     <Layout>
       {/* 1. Hero */}
       <section className="container-x pt-6">
-        <div className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-primary via-primary to-[#0f3a20] text-primary-foreground">
-          <div className="absolute -right-16 -top-16 h-72 w-72 rounded-full bg-secondary/20 blur-3xl" />
-          <div className="absolute -bottom-24 -left-24 h-80 w-80 rounded-full bg-light-teal/30 blur-3xl" />
-          <div className="relative grid gap-8 p-8 md:grid-cols-[1.1fr_1fr] md:p-14">
+        <div className="relative overflow-hidden rounded-3xl bg-black text-white">
+          <img
+            src={heroAmla.url}
+            alt="Anamika Amla Churna — authentic Ayurvedic herbal powder"
+            className="absolute inset-0 h-full w-full object-cover opacity-90"
+            loading="eager"
+          />
+          <div className="absolute inset-0 bg-gradient-to-r from-black/85 via-black/50 to-transparent" />
+          <div className="relative grid gap-8 p-8 md:grid-cols-2 md:p-14 lg:p-16">
             <div className="flex flex-col justify-center">
-              <span className="mb-4 inline-flex w-max items-center gap-2 rounded-full bg-white/10 px-3 py-1 text-xs font-semibold uppercase tracking-widest">
-                <span className="h-1.5 w-1.5 rounded-full bg-secondary" /> Pure · Herbal · Trusted
+              <span className="mb-4 inline-flex w-max items-center gap-2 rounded-full bg-white/10 px-3 py-1 text-xs font-semibold uppercase tracking-widest backdrop-blur">
+                <span className="h-1.5 w-1.5 rounded-full bg-primary" /> Pure · Herbal · Trusted
               </span>
               <h1 className="font-serif text-3xl leading-[1.1] md:text-5xl lg:text-6xl">
                 Ancient Ayurveda,<br />
-                <span className="text-secondary">Modern Wellness.</span>
+                <span className="text-primary">Modern Wellness.</span>
               </h1>
-              <p className="mt-5 max-w-md text-sm opacity-85 md:text-base">
+              <p className="mt-5 max-w-md text-sm opacity-90 md:text-base">
                 Discover authentic churnas, herbal oils and traditional tonics — hand-crafted in Kanpur with time-honoured Ayurvedic wisdom.
               </p>
               <div className="mt-7 flex flex-wrap gap-3">
-                <Link to="/shop" className="btn-secondary">Shop Collection <ArrowRight className="h-4 w-4" /></Link>
-                <Link to="/about-us" className="inline-flex items-center gap-2 rounded-full border border-white/30 px-5 py-2.5 text-sm font-semibold hover:bg-white/10">Our Story</Link>
+                <Link to="/shop" className="btn-primary">Shop Collection <ArrowRight className="h-4 w-4" /></Link>
+                <Link to="/about-us" className="inline-flex items-center gap-2 rounded-full border border-white/40 px-5 py-2.5 text-sm font-semibold hover:bg-white/10">Our Story</Link>
               </div>
-              <div className="mt-8 flex items-center gap-6 text-xs opacity-80">
-                <div><div className="text-xl font-bold text-secondary">21+</div>Products</div>
+              <div className="mt-8 flex items-center gap-6 text-xs opacity-90">
+                <div><div className="text-xl font-bold text-primary">21+</div>Products</div>
                 <div className="h-8 w-px bg-white/20" />
-                <div><div className="text-xl font-bold text-secondary">100%</div>Natural</div>
+                <div><div className="text-xl font-bold text-primary">100%</div>Natural</div>
                 <div className="h-8 w-px bg-white/20" />
-                <div><div className="text-xl font-bold text-secondary">10k+</div>Happy Customers</div>
+                <div><div className="text-xl font-bold text-primary">10k+</div>Happy Customers</div>
               </div>
             </div>
-            <div className="relative hidden md:flex items-center justify-center">
-              <div className="absolute h-72 w-72 rounded-full bg-white/10 backdrop-blur-sm" />
-              <div className="absolute h-56 w-56 rounded-full border border-white/20" />
-              <img src={products[6].image} alt={products[6].name} style={{ mixBlendMode: "multiply" }} className="relative h-72 object-contain drop-shadow-2xl" loading="eager" />
-              <img src={products[3].image} alt="" style={{ mixBlendMode: "multiply" }} className="absolute -left-4 bottom-6 h-32 object-contain drop-shadow-xl" loading="eager" />
-              <img src={products[13].image} alt="" style={{ mixBlendMode: "multiply" }} className="absolute -right-2 top-8 h-32 object-contain drop-shadow-xl" loading="eager" />
-            </div>
+            <div className="hidden md:block" />
           </div>
         </div>
       </section>
