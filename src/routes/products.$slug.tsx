@@ -30,19 +30,47 @@ export const Route = createFileRoute("/products/$slug")({
         { property: "og:url", content: `/products/${p.slug}` },
       ],
       links: [{ rel: "canonical", href: `/products/${p.slug}` }],
-      scripts: [{
-        type: "application/ld+json",
-        children: JSON.stringify({
-          "@context": "https://schema.org",
-          "@type": "Product",
-          name: p.name,
-          description: p.description,
-          image: p.image,
-          brand: { "@type": "Brand", name: "Anamika Ayurvedics" },
-          aggregateRating: { "@type": "AggregateRating", ratingValue: p.rating, reviewCount: p.reviews },
-          offers: { "@type": "Offer", priceCurrency: "INR", price: p.price, availability: "https://schema.org/InStock" },
-        }),
-      }],
+      scripts: [
+        {
+          type: "application/ld+json",
+          children: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "Product",
+            name: p.name,
+            description: p.description,
+            image: p.image,
+            brand: { "@type": "Brand", name: "Anamika Ayurvedics" },
+            category: p.category,
+            sku: p.slug,
+            aggregateRating: { "@type": "AggregateRating", ratingValue: p.rating, reviewCount: p.reviews },
+            offers: { "@type": "Offer", priceCurrency: "INR", price: p.price, availability: "https://schema.org/InStock", url: `/products/${p.slug}` },
+          }),
+        },
+        {
+          type: "application/ld+json",
+          children: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            mainEntity: [
+              {
+                "@type": "Question",
+                name: `What are the benefits of ${p.name}?`,
+                acceptedAnswer: { "@type": "Answer", text: p.description },
+              },
+              {
+                "@type": "Question",
+                name: `How to use ${p.name}?`,
+                acceptedAnswer: { "@type": "Answer", text: p.usage },
+              },
+              {
+                "@type": "Question",
+                name: `What are the ingredients in ${p.name}?`,
+                acceptedAnswer: { "@type": "Answer", text: p.ingredients },
+              },
+            ],
+          }),
+        },
+      ],
     };
   },
   notFoundComponent: () => (
