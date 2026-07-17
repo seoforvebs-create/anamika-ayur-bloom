@@ -101,7 +101,7 @@ export function Header() {
             )}
           </div>
 
-          <div className="flex items-center gap-3 text-foreground sm:gap-4">
+          <div className="flex items-center gap-2 text-foreground sm:gap-3 md:gap-4">
             <a href={`tel:${PHONE_TEL}`} className="hidden lg:flex items-center gap-2 text-sm font-semibold text-primary">
               <span className="grid h-9 w-9 place-items-center rounded-full bg-mint"><Phone className="h-4 w-4 text-primary" /></span>
               <span className="hidden xl:inline">{PHONE_DISPLAY}</span>
@@ -110,7 +110,7 @@ export function Header() {
               <Heart className="h-5 w-5" />
               {hydrated && wishlistCount > 0 && <span className="absolute -right-2 -top-2 grid h-4 w-4 place-items-center rounded-full bg-secondary text-[10px] font-bold text-secondary-foreground">{wishlistCount}</span>}
             </Link>
-            <Link to="/auth" aria-label="Account" className="hidden sm:inline-flex"><User className="h-5 w-5" /></Link>
+            <Link to="/auth" aria-label="Account" className="hidden md:inline-flex"><User className="h-5 w-5" /></Link>
             <Link to="/cart" aria-label="Cart" className="relative">
               <ShoppingCart className="h-5 w-5" />
               <span className="absolute -right-2 -top-2 grid h-4 w-4 place-items-center rounded-full bg-secondary text-[10px] font-bold text-secondary-foreground">{hydrated ? cartCount : 0}</span>
@@ -121,36 +121,6 @@ export function Header() {
             <button aria-label="Menu" className="md:hidden" onClick={() => setMenuOpen(v => !v)}>
               {menuOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
             </button>
-          </div>
-        </div>
-
-        {/* Mobile search (below icons, same header block) */}
-        <div className="container-x pb-3 md:hidden">
-          <div ref={searchRef} className="relative">
-            <div className="flex items-center rounded-full border border-border bg-card px-4 py-2">
-              <Search className="h-4 w-4 text-muted-foreground shrink-0" />
-              <input
-                value={q}
-                onChange={(e) => { setQ(e.target.value); setSearchOpen(true); }}
-                onFocus={() => setSearchOpen(true)}
-                placeholder="Search products..."
-                className="ml-2 w-full min-w-0 bg-transparent text-sm outline-none"
-                aria-label="Search products"
-              />
-            </div>
-            {searchOpen && q.trim() && (
-              <div className="absolute left-0 right-0 top-full z-50 mt-2 max-h-80 overflow-auto rounded-xl border border-border bg-popover p-2 shadow-lg">
-                {results.length > 0 ? results.map(r => (
-                  <Link key={r.slug} to="/products/$slug" params={{ slug: r.slug }} onClick={() => { setQ(""); setSearchOpen(false); }} className="flex items-center gap-3 rounded-lg p-2 hover:bg-muted">
-                    <img src={r.image} alt="" className="h-10 w-10 rounded object-contain bg-cream" />
-                    <div className="min-w-0 flex-1">
-                      <div className="truncate text-sm font-medium">{r.name}</div>
-                      <div className="text-xs text-muted-foreground">₹{r.price}</div>
-                    </div>
-                  </Link>
-                )) : <div className="p-2 text-sm text-muted-foreground">No products found</div>}
-              </div>
-            )}
           </div>
         </div>
       </div>
