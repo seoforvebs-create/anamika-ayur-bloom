@@ -55,8 +55,8 @@ export function Home() {
         </div>
       </section>
 
-      {/* 2. Feature icons */}
-      <section className="container-x mt-8">
+      {/* 2. Feature icons (desktop only – mobile shows above footer) */}
+      <section className="container-x mt-8 hidden md:block">
         <div className="grid gap-4 rounded-2xl bg-card p-4 shadow-sm md:grid-cols-4">
           {features.map(f => (
             <div key={f.title} className="flex items-center gap-3 p-3">
@@ -69,6 +69,7 @@ export function Home() {
           ))}
         </div>
       </section>
+
 
       {/* 3. Daily Discount */}
       <SectionHeader title="Daily Discount You'll Love" />
@@ -245,7 +246,23 @@ export function Home() {
           </form>
         </div>
       </section>
+
+      {/* Feature icons (mobile only – shown right above footer) */}
+      <section className="container-x mt-10 md:hidden">
+        <div className="grid grid-cols-2 gap-3 rounded-2xl bg-card p-3 shadow-sm">
+          {features.map(f => (
+            <div key={f.title} className="flex items-center gap-2 p-2">
+              <span className="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-mint text-primary"><f.icon className="h-4 w-4" /></span>
+              <div className="min-w-0">
+                <div className="truncate text-xs font-semibold">{f.title}</div>
+                <div className="truncate text-[10px] text-muted-foreground">{f.sub}</div>
+              </div>
+            </div>
+          ))}
+        </div>
+      </section>
     </Layout>
+
   );
 }
 
